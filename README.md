@@ -1,6 +1,6 @@
 # Proyecto Perfumería
 
-Este proyecto fue desarrollado para la materia **Algoritmos y Estructuras de Datos II**.
+Este proyecto fue desarrollado para la materia **Algoritmos y Estructuras de Datos II** y representa mis primeros pasos en Java.
 
 ## Descripción
 Se trata de una aplicación de consola en Java que permite gestionar artículos de una perfumería. El sistema permite cargar, mostrar, modificar y eliminar productos.
@@ -23,3 +23,6 @@ Se trata de una aplicación de consola en Java que permite gestionar artículos 
 
 ## Ejecución
 Compilar y ejecutar el proyecto desde la clase principal `Perfumeria`.
+
+---
+Proyecto educativo con fines prácticos.
